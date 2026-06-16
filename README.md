@@ -34,6 +34,4 @@ sprint 2 poo/
     ├── RocadaMecanizada.java
     ├── TrechoRodovia.java
     └── TrechoRodoviaInteligente.java
-AI Tools Directory - dealsbe.com
-Find useful AI tools for content, code, design, research, and automation.
  
